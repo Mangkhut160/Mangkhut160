@@ -52,7 +52,6 @@ I like projects where the engineering is real: training pipelines that actually 
 | [RAG-for-Medical-QA](https://github.com/Mangkhut160/RAG-for-Medical-QA) | Medical QA over a Neo4j knowledge graph with hybrid NER, intent routing, and LoRA-tuned NL2Cypher generation. |
 | [RAG-for-Automotive](https://github.com/Mangkhut160/RAG-for-Automotive) | Multi-stage retrieval + multimodal image understanding + KG enhancement for the automotive domain. |
 | [rag-experiments](https://github.com/Mangkhut160/rag-experiments) | RAG ablations and chunking / rerank / hybrid-retrieval comparisons. |
-| [social-eval-pilot](https://github.com/Mangkhut160/social-eval-pilot) | AI-assisted humanities paper evaluation: multi-model scoring, reliability checks, expert-review workflow. |
 
 ## Stack
 
@@ -122,7 +121,6 @@ I like projects where the engineering is real: training pipelines that actually 
 | [RAG-for-Medical-QA](https://github.com/Mangkhut160/RAG-for-Medical-QA) | 基于 Neo4j 知识图谱的医疗问答，混合 NER + 意图路由 + LoRA 微调的 NL2Cypher 生成。 |
 | [RAG-for-Automotive](https://github.com/Mangkhut160/RAG-for-Automotive) | 多阶段检索 + 多模态图像理解 + KG 增强的汽车领域问答。 |
 | [rag-experiments](https://github.com/Mangkhut160/rag-experiments) | RAG 实验对比: chunking / rerank / 混合检索。 |
-| [social-eval-pilot](https://github.com/Mangkhut160/social-eval-pilot) | AI 辅助人文社科论文评审: 多模型打分、可靠性检查、专家复核流程。 |
 
 ## 技术栈
 
